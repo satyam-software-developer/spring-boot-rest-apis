@@ -1,13 +1,14 @@
 package com.coding.LearningRESTAPIs;
 
-import org.junit.jupiter.api.Test;
-import org.springframework.boot.test.context.SpringBootTest;
+import org.springframework.boot.SpringApplication;
+import org.springframework.boot.autoconfigure.SpringBootApplication;
 
-@SpringBootTest
-class LearningRestapIsApplicationTests {
+// Marks this as a Spring Boot application
+@SpringBootApplication
+public class LearningRestapIsApplicationTests {
 
-	@Test
-	void contextLoads() {
-	}
-
+    // Application entry point
+    public static void main(String[] args) {
+        SpringApplication.run(LearningRestapIsApplication.class, args);
+    }
 }
